@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Имя Фамилия — сценарист рекламы</title>
+  <meta name="description" content="Портфолио сценариста рекламы: идеи, сценарии, ролики." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ХЕДЕР -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">ИМЯ&nbsp;ФАМИЛИЯ</a>
+      <nav class="nav">
+        <a href="#work">Работы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ПЕРВЫЙ ЭКРАН -->
+  <section class="hero" id="top">
+    <div class="container">
+      <p class="hero__kicker">Сценарист рекламы</p>
+      <h1 class="hero__title">Придумываю идеи,<br>которые продают</h1>
+      <p class="hero__text">
+        ТВ, digital, соцсети. От брифа до сценария и раскадровки.
+        Ниже — избранные работы.
+      </p>
+      <a href="#work" class="btn">Смотреть работы</a>
+    </div>
+  </section>
+
+  <!-- ИЗБРАННОЕ -->
+  <section class="section" id="work">
+    <div class="container">
+      <h2 class="section__title">Избранные работы</h2>
+
+      <!-- Фильтры -->
+      <div class="filters" id="filters">
+        <button class="filter is-active" data-filter="all">Все</button>
+        <button class="filter" data-filter="tv">ТВ</button>
+        <button class="filter" data-filter="digital">Digital</button>
+        <button class="filter" data-filter="social">Соцсети</button>
+      </div>
+
+      <!-- Сетка кейсов. Каждый кейс = <article class="card" data-cat="..."> -->
+      <div class="grid" id="grid">
+
+        <!-- КЕЙС 1 -->
+        <article class="card" data-cat="tv">
+          <div class="card__media">
+            <!-- Вставьте ID видео: для YouTube — часть после v= ; для Vimeo — число -->
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_1"
+                    title="Название ролика"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">ТВ · Бренд X</span>
+            <h3 class="card__title">Название кейса</h3>
+            <p class="card__line"><strong>Задача:</strong> что просил клиент.</p>
+            <p class="card__line"><strong>Идея:</strong> ваш ход в одну строку.</p>
+            <p class="card__line"><strong>Результат:</strong> цифры или награда.</p>
+          </div>
+        </article>
+
+        <!-- КЕЙС 2 -->
+        <article class="card" data-cat="digital">
+          <div class="card__media">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_2"
+                    title="Название ролика"
+                    loading="lazy"
+                    allowfullscreen></iframe>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Digital · Бренд Y</span>
+            <h3 class="card__title">Название кейса</h3>
+            <p class="card__line"><strong>Задача:</strong> ...</p>
+            <p class="card__line"><strong>Идея:</strong> ...</p>
+            <p class="card__line"><strong>Результат:</strong> ...</p>
+          </div>
+        </article>
+
+        <!-- КЕЙС 3 -->
+        <article class="card" data-cat="social">
+          <div class="card__media">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_3"
+                    title="Название ролика"
+                    loading="lazy"
+                    allowfullscreen></iframe>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Соцсети · Бренд Z</span>
+            <h3 class="card__title">Название кейса</h3>
+            <p class="card__line"><strong>Задача:</strong> ...</p>
+            <p class="card__line"><strong>Идея:</strong> ...</p>
+            <p class="card__line"><strong>Результат:</strong> ...</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section class="section section--alt" id="about">
+    <div class="container about">
+      <h2 class="section__title">Обо мне</h2>
+      <p class="about__text">
+        Коротко о себе: опыт, индустрии, с кем работали. 2–4 предложения.
+        Можно с характером — это запоминается.
+      </p>
+      <div class="clients">
+        <span>Бренд A</span><span>Бренд B</span><span>Бренд C</span><span>Бренд D</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section" id="contact">
+    <div class="container contact">
+      <h2 class="section__title">Контакты</h2>
+      <p class="contact__text">Открыт к проектам и коллаборациям.</p>
+      <div class="contact__links">
+        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="https://t.me/username" target="_blank" rel="noopener">Telegram</a>
+        <a href="tel:+70000000000">+7 000 000-00-00</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Имя Фамилия</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
